@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Marks</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <h2>Add Student Marks</h2>
+  <form action="AddMarksServlet" method="post">
+    Roll No: <input type="text" name="rollNo" required><br><br>
+    Semester: 
+    <select name="semester">
+      <option value="1">Semester 1</option>
+      <option value="2">Semester 2</option>
+    </select><br><br>
+    Subject: <input type="text" name="subject" required><br><br>
+    Marks Obtained: <input type="number" name="marksObtained" required><br><br>
+    <input type="submit" value="Add Marks">
+  </form>
+</body>
+</html>

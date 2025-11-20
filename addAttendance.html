@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Attendance</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <h2>Mark Student Attendance</h2>
+  <form action="AddAttendanceServlet" method="post">
+    Roll No: <input type="text" name="rollNo" required><br><br>
+    Date: <input type="date" name="attDate" required><br><br>
+    Status:
+    <select name="status">
+      <option value="Present">Present</option>
+      <option value="Absent">Absent</option>
+      <option value="Leave">Leave</option>
+    </select><br><br>
+    Remarks: <input type="text" name="remarks"><br><br>
+    <input type="submit" value="Save Attendance">
+  </form>
+</body>
+</html>

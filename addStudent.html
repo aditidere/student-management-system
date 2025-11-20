@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Add Student</title>
+    <link rel="stylesheet" href="style.css"> <!-- link to your CSS -->
+</head>
+<body>
+    <div class="form-container">
+        <h2>Add Student</h2>
+        <form action="AddStudentServlet" method="post">
+            <label>Roll No:</label>
+            <input type="text" name="rollNo" required><br>
+
+            <label>First Name:</label>
+            <input type="text" name="firstName" required><br>
+
+            <label>Last Name:</label>
+            <input type="text" name="lastName"><br>
+
+            <label>Email:</label>
+            <input type="email" name="email"><br>
+
+            <label>Phone:</label>
+            <input type="text" name="phone"><br>
+
+            <label>DOB:</label>
+            <input type="date" name="dob"><br>
+
+            <label>Class:</label>
+            <input type="text" name="className"><br>
+
+            <h3>Semester 1 Marks</h3>
+            <label>Subject:</label>
+            <input type="text" name="sem1_subject"><br>
+            <label>Marks:</label>
+            <input type="number" name="sem1_marks"><br>
+
+            <h3>Semester 2 Marks</h3>
+            <label>Subject:</label>
+            <input type="text" name="sem2_subject"><br>
+            <label>Marks:</label>
+            <input type="number" name="sem2_marks"><br>
+
+            <h3>Attendance</h3>
+            <label>Status:</label>
+            <input type="text" name="attendance_status"><br>
+            <label>Remarks:</label>
+            <input type="text" name="attendance_remarks"><br><br>
+
+            <button type="submit">Add Student</button>
+        </form>
+    </div>
+</body>
+</html>
